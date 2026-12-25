@@ -1,0 +1,10 @@
+{
+  "id": "installer-and-backup",
+  "name": "Installer and Backup",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Back up installed community extensions, settings, themes, and snippets to a ZIP archive and bulk-install them across desktop and mobile devices.",
+  "author": "GAK0102",
+  "authorUrl": "https://github.com/GAK0102/",
+  "isDesktopOnly": false
+}
