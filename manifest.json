@@ -1,9 +1,0 @@
-{
-  "id": "plugin-zip-bundle",
-  "name": "Plugin ZIP Installer",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "Export selected plugins and settings into a ZIP file and bulk-install them across desktop and mobile devices.",
-  "author": "Custom",
-  "isDesktopOnly": false
-}
